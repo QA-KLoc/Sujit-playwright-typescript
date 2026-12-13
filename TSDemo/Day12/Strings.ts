@@ -121,3 +121,33 @@ console.log("replace typescript=>javascript ", replace);
 let split = str1.split(" ");
 console.log(str1.trim());
 console.log(split);
+
+//What does this return, and what happens to items?
+let items = ["pen", "book"]; 
+let removed = items.pop();      //items - pen  //removed - book
+
+//What does this return? What is the array afterward?
+let items1 = ["a", "b", "c"];
+let removed1 = items.splice(1, 1);    //removed  ["b"] //items  ["a", "c"]
+
+//What does this return, and does it change items?
+let items2 = [10, 20, 30, 40];
+let part2 = items.slice(1, 3);  //items: [10, 20, 30, 40] //part = 20, 30
+
+//What is the result?
+["x"].concat(["y", "z"])    //"x","y","z"
+
+//What does this print?
+let letters = ["a", "b"];
+console.log(letters.toString()); //a,b
+
+//What does this return?
+"hello".split("").reverse().join("") //"olleh"
+
+//What does the following return, and what is the value of text afterward?
+let text4 = "hi";
+text4.toUpperCase();  //"HI"
+
+//What happens in TypeScript here?
+let text = "hi";
+//text[0] = "H";  //error
