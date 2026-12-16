@@ -24,7 +24,7 @@ add(a:number, b:number, c?:number):number{
 }
 
 //constructor overloading o/p
-//creating objects
+//crating objects
 let calci1 = new Calci();
 let calci2 = new Calci(2,3);
 
